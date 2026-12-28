@@ -5,10 +5,9 @@
 
 building [@vixartech](https://cc.vixar.cc/CoMhK)
 
-[**vixar.ht**](https://cc.vixar.cc/A1uIg) · discover new market opportunities
-[**vixar.cc**](https://cc.vixar.cc/XwS5u) · build and optimize conversion funnels
-[**vixar.id**](https://cc.vixar.cc/e7fUL) · share one user base across your products
-
-[**mironenko.dev**](https://cc.vixar.cc/ozAtd) · engineering notes on building, shipping and growing my own products
+- [**vixar.ht**](https://cc.vixar.cc/A1uIg) · discover new market opportunities
+- [**vixar.cc**](https://cc.vixar.cc/XwS5u) · build and optimize conversion funnels
+- [**vixar.id**](https://cc.vixar.cc/e7fUL) · share one user base across your products
+- [**mironenko.dev**](https://cc.vixar.cc/ozAtd) · engineering notes on building, shipping and growing my own products
 
 `golang` `backend` `microservices` `distributed systems` `highload` `http` `grpc` `sql` `postgresql` `redis` `kafka` `nats` `kubernetes` `docker` `linux`
