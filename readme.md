@@ -3,8 +3,6 @@
 [![stars](https://img.shields.io/github/stars/dmironenko?label=stars&color=blue&style=flat)](https://github.com/dmironenko?tab=repositories&sort=stargazers)
 [![top committers](https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Frussia_private%2Fdmironenko.svg&query=concat%28%27RU%20%27%2Csubstring-before%28substring-after%28%2F%2A%2F%40aria-label%2C%27Russia%20%27%29%2C%27%20%28%27%29%29&label=top%20committers&logo=github&color=cd7f32)](https://user-badge.committers.top/russia_private/dmironenko)
 
-building [@vixartech](https://cc.vixar.cc/CoMhK)
-
 - [**vixar.ht**](https://cc.vixar.cc/A1uIg) · discover new market opportunities
 - [**vixar.cc**](https://cc.vixar.cc/XwS5u) · build and optimize conversion funnels
 - [**vixar.id**](https://cc.vixar.cc/e7fUL) · share one user base across your products
